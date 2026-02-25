@@ -1,0 +1,39 @@
+{
+  "name": "rag-mcp-agent",
+  "version": "1.0.0",
+  "description": "RAG-MCP-AI Agent Learning Project - Demonstrates Retrieval-Augmented Generation, Model Context Protocol, and AI Agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "node --test dist/**/*.test.js",
+    "mcp-server": "tsx src/mcp/server.ts",
+    "example": "tsx src/examples/demo.ts"
+  },
+  "keywords": [
+    "RAG",
+    "MCP",
+    "AI Agent",
+    "OpenAI",
+    "Vector Store",
+    "Retrieval"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "openai": "^4.28.0",
+    "chromadb": "^1.8.0",
+    "chromadb-default-embed": "^2.13.0",
+    "uuid": "^9.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/uuid": "^9.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
